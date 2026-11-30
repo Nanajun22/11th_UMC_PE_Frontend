@@ -34,12 +34,8 @@ export function MovieListPage() {
         <main className="mx-auto w-full max-w-[1200px] px-4 py-12 pb-20">
             <div className="mb-8">
                 <h1 className="mb-2 text-[32px] font-bold">
-                    지금 인기 있는 영화
+                    지금 인기있는 영화
                 </h1>
-
-                <p className="text-[#888888]">
-                    UMCine에서 다양한 영화를 만나보세요.
-                </p>
             </div>
 
             {moviesQuery.isPending ? (
