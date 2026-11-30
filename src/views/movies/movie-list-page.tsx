@@ -34,7 +34,7 @@ export function MovieListPage() {
         <main className="mx-auto w-full max-w-[1200px] px-4 py-12 pb-20">
             <div className="mb-8">
                 <h1 className="mb-2 text-[32px] font-bold">
-                    영화 목록
+                    지금 인기 있는 영화
                 </h1>
 
                 <p className="text-[#888888]">
